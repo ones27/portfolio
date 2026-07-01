@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onesmo | Frontend Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar-wrap">
+
+  <nav class="navbar">
+    <a href="#home" class="nav-link active" data-section="home"><span class="nav-icon">🏠</span><span class="i18n" data-en="Home" data-sw="Nyumbani">Home</span></a>
+    <a href="#about" class="nav-link" data-section="about"><span class="nav-icon">🪪</span><span class="i18n" data-en="About" data-sw="Kuhusu">About</span></a>
+    <a href="#projects" class="nav-link" data-section="projects"><span class="nav-icon">📁</span><span class="i18n" data-en="Projects" data-sw="Miradi">Projects</span></a>
+    <a href="#services" class="nav-link" data-section="services"><span class="nav-icon">&lt;/&gt;</span><span class="i18n" data-en="Services" data-sw="Huduma">Services</span></a>
+    <a href="#contact" class="nav-link" data-section="contact"><span class="nav-icon">✉️</span><span class="i18n" data-en="Contact" data-sw="Mawasiliano">Contact</span></a>
+  </nav>
+
+  <div class="nav-right-group">
+    <button id="langToggle" class="lang-toggle" aria-label="Switch language" title="Switch language">
+      <span id="langToggleLabel">SW</span>
+    </button>
+
+    <a href="https://instagram.com" target="_blank" rel="noopener" class="ig-btn" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HOME / HERO ================= -->
+  <section id="home" class="section hero">
+    <div class="hero-left">
+      <div class="badges">
+        <span class="badge dot-badge"><span class="dot"></span><span class="i18n" data-en="System Ready" data-sw="Mfumo Tayari">System Ready</span></span>
+        <span class="badge i18n" data-en="Portfolio 2026" data-sw="Portfolio 2026">Portfolio 2026</span>
+        <span class="badge i18n" data-en="UI Loaded" data-sw="UI Imepakiwa">UI Loaded</span>
+      </div>
+
+      <h1 class="hero-title i18n" data-en-html="Welcome to<br>my Portfolio<br>Website" data-sw-html="Karibu Kwenye<br>Tovuti Yangu<br>ya Portfolio">
+        Welcome to<br>
+        my Portfolio<br>
+        Website
+      </h1>
+
+      <p class="hero-desc i18n" data-en="Building modern, reliable, and fast digital experiences with a focus on clean UI and solid engineering." data-sw="Ninajenga uzoefu wa kidijitali wa kisasa, wa kuaminika, na wa haraka, nikizingatia muundo safi wa UI na uhandisi imara.">
+        Building modern, reliable, and fast digital experiences with a focus on clean UI and solid engineering.
+      </p>
+
+      <p class="live-status i18n" data-en="LIVE STATUS" data-sw="HALI YA SASA">LIVE STATUS</p>
+
+      <div class="hero-actions">
+        <a href="#" class="pill-btn"><span>&lt;/&gt;</span><span class="i18n" data-en="Code" data-sw="Msimbo">Code</span></a>
+        <a href="#about" class="pill-btn"><span>👤</span><span class="i18n" data-en="Profile" data-sw="Wasifu">Profile</span></a>
+        <a href="https://github.com/ones27" target="_blank" rel="noopener" class="pill-btn"><span>⎇</span><span class="i18n" data-en="Source" data-sw="Chanzo">Source</span></a>
+      </div>
+
+      <a href="mailto:onesmolimbe23@gmail.com" class="site-link"><span>🌐</span> onesmolimbe23@gmail.com</a>
+    </div>
+
+    <div class="hero-right">
+      <div class="core-ui-card">
+        <div class="core-ui-top">
+          <span>CORE UI</span>
+          <span class="online-tag i18n" data-en="● ONLINE" data-sw="● MTANDAONI">● ONLINE</span>
+        </div>
+
+        <div class="orbit-wrap">
+          <div class="orbit-ring"></div>
+          <div class="orbit-glow"></div>
+          <div class="orbit-center i18n" data-en="Welcome" data-sw="Karibu">Welcome</div>
+          <div class="orbit-node node-1">📶</div>
+          <div class="orbit-node node-2">📡</div>
+          <div class="orbit-node node-3">💾</div>
+          <div class="orbit-node node-4">⚡</div>
+        </div>
+
+        <div class="core-ui-stats">
+          <div class="stat-box">
+            <span class="stat-num" id="statLoaded">0</span>
+            <span class="stat-label i18n" data-en="Loaded" data-sw="Zimepakiwa">Loaded</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="statMs">0ms</span>
+            <span class="stat-label i18n" data-en="Stable" data-sw="Imara">Stable</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTRO ================= -->
+  <section id="intro" class="section intro">
+    <div class="intro-left">
+      <span class="badge freelance-badge i18n" data-en=". Available for freelance work" data-sw=". Ninapatikana kwa kazi za kujitegemea">. Available for freelance work</span>
+
+      <h2 class="intro-title i18n" data-en="Hi, I'm Onesmo" data-sw="Habari, mimi ni Onesmo">Hi, I'm Onesmo</h2>
+      <h3 class="intro-role i18n" data-en="Frontend Developer" data-sw="Msanidi wa Frontend">Frontend Developer</h3>
+
+      <p class="intro-desc i18n" data-en="I create beautiful, functional, and user-centered digital experiences. With 2+ years of experience in web development, I bring ideas to life through clean code and thoughtful design." data-sw="Ninatengeneza uzoefu wa kidijitali ulio mzuri, unaofanya kazi vizuri, na unaomlenga mtumiaji. Nikiwa na uzoefu wa zaidi ya miaka 2 katika ukuzaji wa tovuti, nabadilisha mawazo kuwa uhalisia kupitia msimbo safi na muundo wa makini.">
+        I create beautiful, functional, and user-centered digital experiences. With 2+ years of experience in web development, I bring ideas to life through clean code and thoughtful design.
+      </p>
+
+      <div class="intro-meta">
+        <span><span class="c-icon">📍</span><span class="i18n" data-en="Based in Tanzania" data-sw="Ninaishi Tanzania">Based in Tanzania</span></span>
+        <span><span class="c-icon">💼</span><span class="i18n" data-en="Available Now" data-sw="Ninapatikana Sasa">Available Now</span></span>
+      </div>
+
+      <div class="intro-actions">
+        <a href="#contact" class="hire-btn">→ <span class="i18n" data-en="Hire Me" data-sw="Niajiri">Hire Me</span></a>
+        <a href="#" class="cv-btn">⬇ <span class="i18n" data-en="Download CV" data-sw="Pakua CV">Download CV</span></a>
+      </div>
+
+      <div class="follow-row">
+        <span class="i18n" data-en="Follow me:" data-sw="Nifuate:">Follow me:</span>
+        <a href="https://github.com/ones27" target="_blank" rel="noopener" class="follow-icon" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.1-3.1-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.3 10.3 0 0 1 5.4 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.3 5.6 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://discord.com" target="_blank" rel="noopener" class="follow-icon" aria-label="Discord">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.5 3l-.3.5c1.7.4 2.7 1 3.7 1.7-1.6-.8-3.2-1.2-4.9-1.2s-3.3.4-4.9 1.2c1-.7 2.1-1.4 3.7-1.8L12.5 3a19.8 19.8 0 0 0-4.8 1.4C4.9 8 4.1 11.4 4.4 14.8a20 20 0 0 0 5.8 2.9l.7-1.2c-1-.4-1.9-.9-2.7-1.5l.5-.4c2.9 1.4 6.1 1.4 8.9 0l.5.4c-.8.6-1.7 1.1-2.7 1.5l.7 1.2a20 20 0 0 0 5.8-2.9c.4-4-.6-7.4-2.6-10.4zM9.7 13.4c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8zm4.6 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8-.7 1.8-1.6 1.8z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/onesmo-limbe-886368410/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BLlSdzbUwThWpx8mGr9eEDw%3D%3D" target="_blank" rel="noopener" class="follow-icon" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8.3 18.6H5.7V9.9h2.6v8.7zM7 8.7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11.6 9.9h-2.6v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.7H10V9.9h2.5v1.2h.1c.3-.6 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4.1v4.8z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="follow-icon" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="intro-right">
+      <div class="intro-photo">
+        <img src="https://api.dicebear.com/7.x/notionists/svg?seed=amine-desk&backgroundColor=ffffff" alt="Amine at his desk">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section about">
+    <div class="about-left">
+      <h2 class="section-title i18n" data-en="About Me" data-sw="Kuhusu Mimi">About Me</h2>
+
+      <p class="i18n" data-en="Hi! I'm Onesmo Mussa, a passionate and creative UI/UX Designer and Frontend Developer based in Tanzania." data-sw="Habari! Mimi ni Onesmo Mussa, Mbunifu wa UI/UX na Msanidi wa Frontend mwenye shauku, ninayeishi Tanzania.">Hi! I'm Onesmo Mussa, a passionate and creative UI/UX Designer and Frontend Developer based in Tanzania.</p>
+
+      <p class="i18n" data-en="I'm currently a second-year Information Technology student, where I've developed a deep interest in designing intuitive and visually appealing user interfaces that bring ideas to life on the web." data-sw="Kwa sasa ni mwanafunzi wa mwaka wa pili wa Technolojia, ambapo nimejenga shauku kubwa katika kubuni miundo ya mtumiaji inayoeleweka kwa urahisi na inayovutia machoni.">I'm currently a second-year Information Technology student, where I've developed a deep interest in designing intuitive and visually appealing user interfaces that bring ideas to life on the web.</p>
+
+      <p class="i18n" data-en="I'm particularly focused on modern web design, responsive layouts, and interactive user experiences that blend beauty with functionality." data-sw="Ninajielekeza zaidi katika muundo wa kisasa wa tovuti, mipangilio inayojibadilisha kulingana na kifaa, na uzoefu wa mtumiaji unaochanganya uzuri na ufanisi.">I'm particularly focused on modern web design, responsive layouts, and interactive user experiences that blend beauty with functionality.</p>
+
+      <p class="i18n" data-en="Right now, I'm improving my skills in:" data-sw="Kwa sasa, ninaboresha ujuzi wangu katika:">Right now, I'm improving my skills in:</p>
+
+      <ul class="tag-list">
+        <li class="i18n" data-en="#Figma and Adobe XD for UI/UX design" data-sw="#Figma na Adobe XD kwa muundo wa UI/UX">#Figma and Adobe XD for UI/UX design</li>
+        <li class="i18n" data-en="#HTML, CSS, JavaScript, and Tailwind CSS for frontend development" data-sw="#HTML, CSS, JavaScript, na Tailwind CSS kwa ukuzaji wa frontend">#HTML, CSS, JavaScript, and Tailwind CSS for frontend development</li>
+        <li class="i18n" data-en="#Creating personal projects and exploring new web technologies to expand my portfolio" data-sw="#Kutengeneza miradi binafsi na kuchunguza teknolojia mpya za tovuti ili kukuza portfolio yangu">#Creating personal projects and exploring new web technologies to expand my portfolio</li>
+      </ul>
+    </div>
+
+    <div class="about-right">
+      <div class="polaroid">
+        <img src="https://api.dicebear.com/7.x/notionists/svg?seed=amine-formal&backgroundColor=f5f0e8" alt="Amine portrait">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section projects">
+    <h2 class="section-title centered i18n" data-en="Featured Work" data-sw="Kazi Zangu Bora">Featured Work</h2>
+    <p class="section-sub i18n" data-en="A showcase of my recent projects demonstrating expertise in full-stack development, modern frameworks, and creative problem-solving." data-sw="Mkusanyiko wa miradi yangu ya hivi karibuni unaoonyesha ujuzi katika ukuzaji kamili wa tovuti, mifumo ya kisasa, na utatuzi wa matatizo kwa ubunifu.">
+      A showcase of my recent projects demonstrating expertise in full-stack development, modern frameworks, and creative problem-solving.
+    </p>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-thumb thumb-1"></div>
+        <h3 class="i18n" data-en="E-Commerce Website" data-sw="Tovuti ya Biashara Mtandaoni">E-Commerce Website</h3>
+        <p class="i18n" data-en="Modern online store with product filtering, cart, and payment system." data-sw="Duka la kisasa la mtandaoni lenye uchujaji wa bidhaa, kikapu, na mfumo wa malipo.">Modern online store with product filtering, cart, and payment system.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb thumb-2"></div>
+        <h3 class="i18n" data-en="Portfolio Website" data-sw="Tovuti ya Portfolio">Portfolio Website</h3>
+        <p class="i18n" data-en="Personal portfolio to showcase my design and coding projects." data-sw="Portfolio binafsi ya kuonyesha miradi yangu ya ubunifu na uandishi wa msimbo.">Personal portfolio to showcase my design and coding projects.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb thumb-3"></div>
+        <h3 class="i18n" data-en="Weather App" data-sw="Programu ya Hali ya Hewa">Weather App</h3>
+        <p class="i18n" data-en="Responsive app showing real-time weather data using API integration." data-sw="Programu inayojibadilisha kulingana na kifaa, inayoonyesha data ya hali ya hewa kwa wakati halisi kupitia API.">Responsive app showing real-time weather data using API integration.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">API</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb thumb-4"></div>
+        <h3 class="i18n" data-en="Blog Website" data-sw="Tovuti ya Blogu">Blog Website</h3>
+        <p class="i18n" data-en="Clean and simple blogging platform with markdown support." data-sw="Jukwaa safi na rahisi la blogu lenye msaada wa markdown.">Clean and simple blogging platform with markdown support.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">Tailwind</span><span class="chip">JavaScript</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb thumb-5"></div>
+        <h3 class="i18n" data-en="Game Landing Page" data-sw="Ukurasa wa Mchezo">Game Landing Page</h3>
+        <p class="i18n" data-en="Landing page for a game with animations and parallax effects." data-sw="Ukurasa wa kuingilia wa mchezo wenye michoro ya mwendo na madoido ya parallax.">Landing page for a game with animations and parallax effects.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">GSAP</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb thumb-6"></div>
+        <h3 class="i18n" data-en="Task Manager" data-sw="Kidhibiti Kazi">Task Manager</h3>
+        <p class="i18n" data-en="Task tracking web app with CRUD features and clean UI." data-sw="Programu ya kufuatilia kazi yenye vipengele vya CRUD na muundo safi.">Task tracking web app with CRUD features and clean UI.</p>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span>
+        </div>
+        <div class="link-row">
+          <a href="#" class="link-btn ghost">⎇ GitHub</a>
+          <a href="#" class="link-btn solid i18n" data-en="↗ Live Demo" data-sw="↗ Onyesho Halisi">↗ Live Demo</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services" class="section services">
+    <h2 class="section-title centered i18n" data-en="Our Features &amp; Services" data-sw="Huduma Zetu">Our Features &amp; Services</h2>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">&lt;/&gt;</div>
+        <h3 class="i18n" data-en="Web Development" data-sw="Ukuzaji wa Tovuti">Web Development</h3>
+        <p class="i18n" data-en="I create responsive, modern websites using the latest technologies and best practices. From concept to deployment, I ensure your website looks great and performs perfectly." data-sw="Ninatengeneza tovuti za kisasa zinazojibadilisha kulingana na kifaa, kwa kutumia teknolojia za hivi karibuni na mbinu bora. Kutoka wazo hadi uzinduzi, nahakikisha tovuti yako inaonekana vizuri na inafanya kazi kikamilifu.">I create responsive, modern websites using the latest technologies and best practices. From concept to deployment, I ensure your website looks great and performs perfectly.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="Responsive Design" data-sw="Muundo Unaojibadilisha">Responsive Design</span>
+          <span class="chip i18n" data-en="Performance Optimized" data-sw="Ufanisi Bora">Performance Optimized</span>
+          <span class="chip i18n" data-en="SEO Friendly" data-sw="Rafiki wa SEO">SEO Friendly</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3 class="i18n" data-en="Mobile Development" data-sw="Ukuzaji wa Simu">Mobile Development</h3>
+        <p class="i18n" data-en="Building cross-platform mobile applications that work seamlessly on both iOS and Android devices using modern frameworks and tools." data-sw="Ninatengeneza programu za simu zinazofanya kazi vizuri kwenye iOS na Android kwa kutumia mifumo na zana za kisasa.">Building cross-platform mobile applications that work seamlessly on both iOS and Android devices using modern frameworks and tools.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="Cross-Platform" data-sw="Mifumo Mbalimbali">Cross-Platform</span>
+          <span class="chip i18n" data-en="Native Performance" data-sw="Ufanisi Asilia">Native Performance</span>
+          <span class="chip i18n" data-en="User-Friendly" data-sw="Rafiki wa Mtumiaji">User-Friendly</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3 class="i18n" data-en="UI/UX Design" data-sw="Muundo wa UI/UX">UI/UX Design</h3>
+        <p class="i18n" data-en="Designing intuitive and beautiful user interfaces that provide exceptional user experiences. I focus on usability, accessibility, and visual appeal." data-sw="Ninabuni miundo ya mtumiaji inayoeleweka kwa urahisi na yenye kuvutia, inayotoa uzoefu bora kwa mtumiaji. Ninazingatia urahisi wa matumizi, ufikivu, na uzuri wa kuonekana.">Designing intuitive and beautiful user interfaces that provide exceptional user experiences. I focus on usability, accessibility, and visual appeal.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="User-Centered" data-sw="Inayomlenga Mtumiaji">User-Centered</span>
+          <span class="chip i18n" data-en="Modern Design" data-sw="Muundo wa Kisasa">Modern Design</span>
+          <span class="chip i18n" data-en="Accessibility" data-sw="Ufikivu">Accessibility</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🚀</div>
+        <h3 class="i18n" data-en="Performance Optimization" data-sw="Uboreshaji wa Ufanisi">Performance Optimization</h3>
+        <p class="i18n" data-en="Improving load times and runtime performance so your site feels instant, on every device and connection." data-sw="Ninaboresha muda wa upakiaji na ufanisi wa uendeshaji ili tovuti yako ihisi ya haraka, kwenye kifaa na muunganisho wowote.">Improving load times and runtime performance so your site feels instant, on every device and connection.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="Fast Loading" data-sw="Upakiaji wa Haraka">Fast Loading</span>
+          <span class="chip i18n" data-en="Lightweight" data-sw="Nyepesi">Lightweight</span>
+          <span class="chip i18n" data-en="Scalable" data-sw="Inayoweza Kukua">Scalable</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3 class="i18n" data-en="Maintenance &amp; Support" data-sw="Matengenezo na Msaada">Maintenance &amp; Support</h3>
+        <p class="i18n" data-en="Ongoing support to keep your website updated, secure, and running smoothly long after launch." data-sw="Msaada wa kuendelea kuweka tovuti yako ikiwa mpya, salama, na inayofanya kazi vizuri muda mrefu baada ya uzinduzi.">Ongoing support to keep your website updated, secure, and running smoothly long after launch.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="Reliable" data-sw="Ya Kuaminika">Reliable</span>
+          <span class="chip i18n" data-en="Secure" data-sw="Salama">Secure</span>
+          <span class="chip i18n" data-en="Ongoing" data-sw="Inayoendelea">Ongoing</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">💡</div>
+        <h3 class="i18n" data-en="Consulting" data-sw="Ushauri">Consulting</h3>
+        <p class="i18n" data-en="Helping you plan the right tech stack and architecture before writing a single line of code." data-sw="Ninakusaidia kupanga teknolojia na muundo sahihi kabla ya kuandika hata mstari mmoja wa msimbo.">Helping you plan the right tech stack and architecture before writing a single line of code.</p>
+        <div class="chip-row center">
+          <span class="chip i18n" data-en="Strategy" data-sw="Mkakati">Strategy</span>
+          <span class="chip i18n" data-en="Architecture" data-sw="Muundo">Architecture</span>
+          <span class="chip i18n" data-en="Guidance" data-sw="Uongozi">Guidance</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section contact">
+    <div class="contact-left">
+      <h2 class="section-title i18n" data-en="Get In Touch" data-sw="Wasiliana Nasi">Get In Touch</h2>
+      <p class="i18n" data-en="Let's collaborate! I am always open to discussing exciting projects and new opportunities." data-sw="Tushirikiane! Niko wazi kila wakati kujadili miradi ya kusisimua na fursa mpya.">Let's collaborate! I am always open to discussing exciting projects and new opportunities.</p>
+
+      <ul class="contact-info">
+        <li><span class="c-icon">✉️</span> onesmolimbe23@gmail.com</li>
+        <li><span class="c-icon">📞</span> +255768218075</li>
+        <li><span class="c-icon">📍</span> East Africa, Tanzania</li>
+      </ul>
+
+      <div class="social-row">
+        <a href="https://github.com/ones27" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.1-3.1-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.3 10.3 0 0 1 5.4 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.3 5.6 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/onesmo-limbe-886368410/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BLlSdzbUwThWpx8mGr9eEDw%3D%3D" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8.3 18.6H5.7V9.9h2.6v8.7zM7 8.7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11.6 9.9h-2.6v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.7H10V9.9h2.5v1.2h.1c.3-.6 1.2-1.4 2.5-1.4 2.7 0 3.2 1.8 3.2 4.1v4.8z"/></svg>
+        </a>
+        <a href="https://wa.me/255768218075" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.3c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.6-.6-2.9-1.3-4.8-4.2-4.9-4.4-.1-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.9 1.5 1.9 2.4 1.3 1.2 2.4 1.5 2.7 1.7.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.9-.1 1.6z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="nameField" class="i18n" data-en="Your Name" data-sw="Jina Lako" placeholder="Your Name" required>
+        <input type="email" id="emailField" class="i18n" data-en="Your Email" data-sw="Barua Pepe Yako" placeholder="Your Email" required>
+        <textarea id="messageField" rows="5" class="i18n" data-en="Your Message" data-sw="Ujumbe Wako" placeholder="Your Message" required></textarea>
+        <button type="submit" class="send-btn i18n" data-en="Send Message" data-sw="Tuma Ujumbe">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Onesmo Mussa. <span class="i18n" data-en="All rights reserved." data-sw="Haki zote zimehifadhiwa.">All rights reserved.</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
